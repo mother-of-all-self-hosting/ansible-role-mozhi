@@ -67,6 +67,10 @@ On top of that: the labels file the role renders is checked on the container, th
 
 Mozhi has no honest version surface to assert against: `/api/version` reports the version of the Fiber framework and of the Go toolchain it was built with, not a Mozhi version, and the image carries no OCI labels at all. Upstream publishes only a `latest` tag, so there is no version for the role to name either. See [`.github/renovate.json`](../.github/renovate.json) for what that means for automerging.
 
+### `default-stale-container`
+
+Tests that Mozhi is still considered to need a restart when its configuration changed, but the service was not restarted afterwards (e.g. because a previous run failed midway).
+
 ## Running
 
 By default it is configured to run the scenarios on Ubuntu 26.04.

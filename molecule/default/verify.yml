@@ -67,6 +67,8 @@
       - "<option value=\"auto\" selected>"
       - "<option value=\"en\" selected>"
 
+    mozhi_verify_timezone: Asia/Tokyo
+
     mozhi_verify_units:
       - mozhi.service
 
@@ -280,7 +282,7 @@
         - name: Assert the env file the role wrote reached the container environment
           ansible.builtin.assert:
             that:
-              - "'TZ=' ~ mozhi_environment_variables_tz in mozhi_container.Config.Env"
+              - "'TZ=' ~ mozhi_verify_timezone in mozhi_container.Config.Env"
               - "'MOZHI_USER_AGENT=MASH-Molecule-Verify' in mozhi_container.Config.Env"
             fail_msg: >-
               The container environment does not carry what the role's env file

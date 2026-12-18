@@ -99,7 +99,7 @@ provisioner:
         #   accident
         # - an unset MOZHI_DEFAULT_TARGET_LANG becomes `en`, which is also the
         #   role's default, so this asks for `de`
-        mozhi_environment_variables_tz: Europe/Sofia
+        mozhi_environment_variables_tz: Asia/Tokyo
         mozhi_environment_variables_mozhi_default_engine: reverso
         mozhi_environment_variables_mozhi_default_source_lang: fr
         mozhi_environment_variables_mozhi_default_prefer_autodetect: false
